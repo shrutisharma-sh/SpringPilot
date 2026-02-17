@@ -1,0 +1,3 @@
+java.lang.NullPointerException: Cannot invoke "User.getName()" because "user" is null
+    at com.example.demo.UserService.getUser(UserService.java:25)
+    at com.example.demo.UserController.getUser(UserController.java:18)

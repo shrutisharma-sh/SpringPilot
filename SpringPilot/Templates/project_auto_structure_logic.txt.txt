@@ -1,0 +1,20 @@
+Spring Boot Auto Project Organizer Logic
+
+Trigger:
+When user creates new Spring Boot project folder
+
+Actions:
+1. Detect project base directory.
+2. Create standard folders:
+   - controller
+   - service
+   - repository
+   - model
+   - config
+   - dto
+   - exception
+3. Generate:
+   - GlobalExceptionHandler template
+   - AppConfig template
+   - README.md with project overview
+4. Log project creation in Reports folder.

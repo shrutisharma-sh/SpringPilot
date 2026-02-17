@@ -1,0 +1,14 @@
+Time Tracking Logic (Designed for Accomplish Integration)
+
+Trigger:
+- Detect active window application name.
+
+If Active Window contains:
+- "IntelliJ" → Count as Coding Time
+- "YouTube" → Count as Learning Time
+- If Stack Trace detected → Start Debug Timer
+
+Every 10 PM:
+- Summarize total time spent in each category
+- Generate daily report
+- Save inside Reports folder

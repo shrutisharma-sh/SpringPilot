@@ -1,0 +1,21 @@
+# {{Exception_Name}}
+
+## 📌 What It Means
+(Simple explanation)
+
+## 🔍 Why It Happens in Spring Boot
+- Cause 1
+- Cause 2
+- Cause 3
+
+## 🛠 How To Fix
+1. Step 1
+2. Step 2
+3. Step 3
+
+## 🚫 How To Prevent
+- Best practice 1
+- Best practice 2
+
+---
+Generated on: {{Date}}

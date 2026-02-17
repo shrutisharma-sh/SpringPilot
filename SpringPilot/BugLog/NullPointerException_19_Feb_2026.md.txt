@@ -1,0 +1,48 @@
+# NullPointerException
+
+## 📌 What It Means
+A NullPointerException occurs when your program tries to use an object reference that is null.  
+In this case, the "user" object is null, and the code is trying to call user.getName().
+
+Java cannot call methods on a null object, so it throws this exception.
+
+## 🔍 Why It Happens in Spring Boot
+Common causes include:
+
+- Object not initialized before use
+- Missing dependency injection (@Autowired not working)
+- Database returned null but not handled properly
+- Service method returning null without validation
+- Incorrect request parameter or ID leading to null data
+
+In this case:
+The method getUser() is trying to access user.getName() but "user" was never assigned a valid object.
+
+## 🛠 How To Fix
+
+1. Add a null check before calling methods:
+
+   if (user != null) {
+       user.getName();
+   }
+
+2. Ensure the object is properly initialized.
+3. Verify database query is returning a valid object.
+4. Use Optional where appropriate.
+5. Add proper exception handling.
+
+## 🚫 How To Prevent
+
+- Always validate objects before using them.
+- Use Optional<T> to avoid null issues.
+- Apply defensive programming practices.
+- Add proper logging before accessing objects.
+- Write unit tests for service layer methods.
+
+---
+Generated on: 19 Feb 2026
+
+## 📊 Error Metadata
+- Occurrences: 2
+- First Seen: 19 Feb 2026
+- Last Seen: 20 Feb 2026
